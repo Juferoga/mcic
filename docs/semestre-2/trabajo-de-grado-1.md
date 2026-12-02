@@ -6,7 +6,7 @@ Desarrollo del proyecto de tesis a partir del anteproyecto aprobado.
 
 ## Avance
 
-<p class="pbar-label">Corte: 25 de noviembre de 2026 · ✅ entregado · 🔶 en curso o por entregar</p>
+<p class="pbar-label">Corte: 2 de diciembre de 2026 · ✅ entregado · 🔶 en curso o por entregar</p>
 
 | Entrega | Detalle | Estado |
 |---------|---------|:------:|
@@ -15,6 +15,7 @@ Desarrollo del proyecto de tesis a partir del anteproyecto aprobado.
 | Carta de viabilidad | Carta de aval y viabilidad del grupo de investigación ComplexUD | ✅ |
 | Reporte de nota | Formato de reporte de nota diligenciado y firmado | ✅ |
 | Radicación ante la coordinación | Los tres documentos se radicaron el 20 de noviembre de 2026 (fecha máxima: 21 de noviembre) | ✅ |
+| Avance expuesto | Presentación del avance del semestre | ✅ |
 | Nota final | La carga la directora; fecha máxima de reporte de notas 2026-3: 11 de diciembre | 🔶 |
 
 ## Compromisos de la asignatura

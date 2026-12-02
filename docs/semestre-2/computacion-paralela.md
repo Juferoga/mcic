@@ -7,11 +7,11 @@ Programación paralela y de alto rendimiento: GPU (OpenACC, CUDA con Numba) y c�
 ## Avance
 
 
-<p class="pbar-label">Corte: 23 de noviembre de 2026 · ✅ entregado · 🔶 en curso o por entregar</p>
+<p class="pbar-label">Corte: 2 de diciembre de 2026 · ✅ entregado · 🔶 en curso o por entregar</p>
 
 | Entrega | Tema | Estado |
 |---------|------|:------:|
 | Reto 1 | Tubería CNN (convolución 2D + ReLU + MaxPooling) acelerada en GPU con OpenACC, medida contra la versión secuencial en CPU. Incluye documentación técnica y presentación Beamer. | ✅ |
 | Taller Dask | Brecha digital en Colombia: procesamiento distribuido con Dask sobre datasets de Datos Abiertos Colombia. | ✅ |
 | Reto 2 | Pipeline NLP en GPU con CUDA + Numba (tokenización, BoW, TF-IDF, bigramas y sentimiento) sobre un corpus de 6 libros en español (~60 mil documentos, 1,2 M palabras), validado contra CPU y con medición de speedup. | ✅ |
-| Proyecto final | Por definir. | 🔶 |
+| Proyecto final | Entregado. | ✅ |

@@ -1,7 +1,7 @@
 
 # 🚧 Semestre II — 2026-3
 
-![Estado](https://img.shields.io/badge/Estado-En_curso-orange?style=flat-square) ![Créditos](https://img.shields.io/badge/Créditos-0%2F16_(en_cursado)-lightgrey?style=flat-square) ![Corte](https://img.shields.io/badge/Corte-23_nov_2026-blue?style=flat-square)
+![Estado](https://img.shields.io/badge/Estado-En_curso-orange?style=flat-square) ![Créditos](https://img.shields.io/badge/Créditos-0%2F16_(en_cursado)-lightgrey?style=flat-square) ![Corte](https://img.shields.io/badge/Corte-2_dic_2026-blue?style=flat-square)
 
 ```text
 ░░░░░░░░░░  0 / 16 créditos acreditados · semestre en curso (inició en agosto de 2026)
@@ -18,14 +18,14 @@
 
 ## Avance por materia
 
-> Corte: **23 de noviembre de 2026** (semana 16 de clases). ✅ entregado · 🔶 en curso o por entregar.
+> Corte: **2 de diciembre de 2026** (cierre de semestre). ✅ entregado · 🔶 en curso o por entregar.
 
 | Materia | Avance |
 |---|---|
-| Inteligencia Computacional | ✅ Talleres 1–3 · ✅ Taller 4 (robot difuso) · ✅ Taller 5 (lógica difusa) · ✅ Taller 6 (NAR/NARX sobre PM2.5) · ✅ Tarea 1 (algoritmo genético desde cero) · ✅ Trabajo 1 · 🔶 Proyecto final *riesgo de commits del kernel de Linux con un clasificador difuso-evolutivo*: entregables 1–3 enviados; faltan el 4 (29 nov), la entrega final (3 dic) y la sustentación (4 dic) |
-| Computación Paralela | ✅ Reto 1: tubería CNN en OpenACC (GPU vs. CPU) · ✅ Taller Dask: brecha digital en Colombia · ✅ Reto 2: pipeline NLP en GPU con CUDA + Numba · 🔶 Proyecto final |
-| Inteligencia de Negocios | ✅ Taller 1: guía NovaRetail 360 · ✅ Taller 2: modelamiento dimensional e indicadores · 🔶 Proyecto final con Carlos Mora, *¿En qué invertir para crecer el próximo año?* (CredCorp Capital: SQL, estrella, modelo de conversión y Monte Carlo): informe y presentación listos, falta el cierre (submódulo [`mcic-inteligencia-negocios`](mcic-business-intelligence/4.ProyectoFinal/mcic-inteligencia-negocios/)) |
-| Trabajo de Grado I | ✅ Reunión de establecimiento de actividades (2026-08-06) · 🔶 Borradores de las actas de seguimiento S-01 a S-16 en el formato oficial (.docx) · Compromisos de la asignatura: actas de inicio, seguimiento (mín. 4) y final; avance del 50 % certificado por la directora; viabilidad del grupo de investigación (máx. semana 10) |
+| Inteligencia Computacional | ✅ Talleres 1–3 · ✅ Taller 4 (robot difuso) · ✅ Taller 5 (lógica difusa) · ✅ Taller 6 (NAR/NARX sobre PM2.5) · ✅ Tarea 1 (algoritmo genético desde cero) · ✅ Trabajo 1 · 🔶 Proyecto final *riesgo de commits del kernel de Linux con un clasificador difuso-evolutivo*: entregables 1–4 listos; faltan la entrega final (3 dic) y la sustentación (4 dic) |
+| Computación Paralela | ✅ Reto 1: tubería CNN en OpenACC (GPU vs. CPU) · ✅ Taller Dask: brecha digital en Colombia · ✅ Reto 2: pipeline NLP en GPU con CUDA + Numba · ✅ Proyecto final (entregado) |
+| Inteligencia de Negocios | ✅ Taller 1: guía NovaRetail 360 · ✅ Taller 2: modelamiento dimensional e indicadores · 🔶 Proyecto final con Carlos Mora, *¿En qué invertir para crecer el próximo año?* (CredCorp Capital: SQL, estrella, modelo de conversión y Monte Carlo): informe entregado y proyecto expuesto (submódulo [`mcic-inteligencia-negocios`](mcic-business-intelligence/4.ProyectoFinal/mcic-inteligencia-negocios/)) |
+| Trabajo de Grado I | ✅ Reunión de inicio (2026-08-06) · ✅ Actas de seguimiento firmadas, carta de viabilidad de ComplexUD y reporte de nota radicados (20 nov) · ✅ Avance expuesto · 🔶 Nota final: la carga la directora antes del 11 de diciembre |
 
 ## Enlaces a README de submódulos
 
