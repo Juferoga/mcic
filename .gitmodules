@@ -1,27 +1,35 @@
 [submodule "semestre-1/mcic-computing"]
 	path = semestre-1/mcic-computing
 	url = git@github.com:Juferoga/mcic-computing.git
+	update = none
 [submodule "semestre-1/mcic-math-tools-data"]
 	path = semestre-1/mcic-math-tools-data
 	url = git@github.com:Juferoga/mcic-math-tools-data.git
+	update = none
 [submodule "semestre-1/mcic-data-analytics"]
 	path = semestre-1/mcic-data-analytics
 	url = git@github.com:Juferoga/mcic-data-analytics.git
+	update = none
 [submodule "semestre-2/mcic-computational-intelligence"]
 	path = semestre-2/mcic-computational-intelligence
 	url = git@github.com:Juferoga/mcic-computational-intelligence.git
+	update = none
 [submodule "semestre-2/mcic-business-intelligence"]
 	path = semestre-2/mcic-business-intelligence
 	url = git@github.com:Juferoga/mcic-business-intelligence.git
+	update = none
 [submodule "semestre-2/mcic-parallel-computing"]
 	path = semestre-2/mcic-parallel-computing
 	url = git@github.com:Juferoga/mcic-parallel-computing.git
 [submodule "semestre-2/mcic-trabajo-grado-1"]
 	path = semestre-2/mcic-trabajo-grado-1
 	url = git@github.com:Juferoga/mcic-trabajo-grado-1.git
+	update = none
 [submodule "general/session-recorder"]
 	path = general/session-recorder
 	url = git@github.com:Juferoga/session-recorder.git
+	update = none
 [submodule ".UniversidadDistrital-manual-marca"]
 	path = .UniversidadDistrital-manual-marca
 	url = git@github.com:Juferoga/ud-manual-marca.git
+	update = none
