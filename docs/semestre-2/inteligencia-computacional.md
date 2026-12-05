@@ -7,7 +7,7 @@ Técnicas de inteligencia computacional: redes neuronales, computación evolutiv
 ## Avance
 
 
-<p class="pbar-label">Corte: 2 de diciembre de 2026 · ✅ entregado · 🔶 en curso o por entregar</p>
+<p class="pbar-label">Corte: 4 de diciembre de 2026 · ✅ entregado · 🔶 en curso o por entregar</p>
 
 | Entrega | Tema | Estado |
 |---------|------|:------:|
@@ -20,4 +20,21 @@ Técnicas de inteligencia computacional: redes neuronales, computación evolutiv
 | Tarea 1 | Algoritmo genético binario programado desde cero, con interfaz web y modelo en NetLogo | ✅ |
 | Trabajo 1 | Limpieza de datos en casa | ✅ |
 | Proyecto final · entregables 1–4 | *Riesgo de los commits del kernel de Linux bajo deriva temporal con un clasificador difuso-evolutivo interpretable* (CRISP-ML(Q), artículo IEEE) | ✅ |
-| Proyecto final · cierre | Entrega final (3 dic) y sustentación (4 dic) | 🔶 |
+| Proyecto final · cierre | Entrega final (artículo y código) y sustentación | ✅ |
+
+## Notas
+
+Notas sobre 50, según la planilla del docente al 4 de diciembre de 2026. La definitiva aún no está cargada en el sistema académico.
+
+| Componente | Peso | Nota |
+|------------|:----:|:----:|
+| Taller 1: Perceptrón y Adaline | 10 % | 42 |
+| Taller 2: MLP y backpropagation | 10 % | 46 |
+| Taller 3: Deep learning | 10 % | 38 |
+| Taller 4: Lógica difusa | 10 % | 49 |
+| Taller 5: Series de tiempo | 10 % | 46 |
+| Taller 6: Algoritmos genéticos | 10 % | 42 |
+| Proyecto final | 40 % | 45,9 |
+| **Nota provisional** | | **4,5** |
+
+El proyecto final se compone de los entregables 1 a 4 (46, 48, 47 y 45, cada uno con el 10 %), la entrega final (44, con el 45 %) y la sustentación (50, con el 15 %).

@@ -100,7 +100,7 @@ extra:
         estado: en-curso
         creditos: 0
         total: 16
-        resumen: En curso · corte 23 nov 2026 · créditos al cierre
+        resumen: En curso · corte 4 dic 2026 · créditos al cierre
         doc: semestre-2/index.md
         tema: aurora
         color: "#1291c0"
@@ -163,8 +163,8 @@ extra:
         semestre: s2
         componente: Profundización II
         docente: Cesar Andrey Perdomo Charry
-        entregas: 11
-        siguiente: Proyecto final · entregable 4 y sustentación
+        entregas: 13
+        siguiente: Nota definitiva en el sistema (provisional 4.5)
         doc: semestre-2/inteligencia-computacional.md
         tema: neural
         color: "#6fdcb0"
@@ -174,8 +174,8 @@ extra:
         semestre: s2
         componente: Profundización III
         docente: Nelson Enrique Vera Parra
-        entregas: 3
-        siguiente: Proyecto final
+        entregas: 4
+        siguiente: Nota del proyecto final (parciales 50 y 50)
         doc: semestre-2/computacion-paralela.md
         tema: wavefront
         color: "#ff6b6e"
